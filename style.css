@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,700;1,300&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Noto Sans', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+    min-height: 100vh;
+    width: 100vw;
+}
+
+nav {
+    background: #181818;
+    color: #fff;
+    padding: 18px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    width: 100vw;
+}
+
+.logo {
+    margin: 0 40px;
+    font-weight: 900;
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: #00b894;
+    transition: color 0.2s;
+}
+.logo:hover {
+    color: #0984e3;
+}
+
+ul {
+    display: flex;
+    margin: 0 40px;
+    align-items: center;
+    gap: 20px;
+}
+
+ul > li {
+    list-style: none;
+    margin: 0 10px;
+    cursor: pointer;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+}
+ul > li:hover {
+    background: #00b894;
+    color: #fff;
+}
+
+.container {
+    width: 100vw;
+    margin: 0 auto;
+    padding: 40px 5vw 32px 5vw;
+    background: rgba(255,255,255,0.95);
+    border-radius: 0;
+    box-shadow: 0 6px 32px rgba(0,0,0,0.04);
+}
+
+h1, h2, h3 {
+    margin: 18px 0 12px 0;
+    color: #222;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.1rem;
+    color: #0984e3;
+}
+
+h2 {
+    font-size: 1.3rem;
+    color: #00b894;
+}
+
+p {
+    color: #555;
+    margin-bottom: 18px;
+}
+
+table {
+    width: 100%;
+    margin: 18px 0 28px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #f8fafc;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px 10px;
+    text-align: left;
+    border-bottom: 1.5px solid #e0e0e0;
+}
+
+th {
+    background: #00b894;
+    color: #fff;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background: #f1f7fa;
+}
+
+tr:nth-child(odd) {
+    background: #fff;
+}
+
+.btn, .btnsm, .copy-button {
+    padding: 8px 18px;
+    background: linear-gradient(90deg, #00b894 60%, #0984e3 100%);
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    margin: 18px 0;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+
+.btn:hover, .btnsm:hover, .copy-button:hover {
+    background: linear-gradient(90deg, #0984e3 60%, #00b894 100%);
+    transform: translateY(-2px) scale(1.04);
+}
+
+.btnsm, .copy-button {
+    margin: 0 35px;
+    padding: 6px 12px;
+    font-size: 0.95em;
+}
+
+form {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 500;
+    color: #222;
+    margin-bottom: 2px;
+}
+
+input[type="text"], input[type="password"] {
+    padding: 10px 12px;
+    border: 1.5px solid #dfe6e9;
+    border-radius: 7px;
+    font-size: 1em;
+    background: #f8fafc;
+    transition: border 0.2s;
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+input[type="text"]:focus, input[type="password"]:focus {
+    border: 1.5px solid #00b894;
+    outline: none;
+    background: #fff;
+}
+
+#alert {
+    display: none;
+    color: #00b894;
+    font-weight: 600;
+    margin-left: 10px;
+    font-size: 1em;
+}
+
+@media (max-width: 900px) {
+    .container {
+        padding: 24px 4vw;
+    }
+    nav, ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px 0;
+    }
+    .logo, ul {
+        margin: 0 20px;
+    }
+    .logo {
+        margin-bottom: 8px;
+    }
+    ul > li {
+        width: 100%;
+        margin: 4px 0;
+        padding: 10px 12px;
+    }
+    table, th, td {
+        font-size: 0.9em;
+    }
+}
+
+/* Mobile Styles - For phones (screen width less than 600px) */
+@media (max-width: 600px) {
+    /* Reduce padding on mobile */
+    .container {
+        padding: 12px 4vw;
+    }
+    
+    /* Make headings smaller on mobile */
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    h2 {
+        font-size: 1.2rem;
+    }
+    
+    /* Make table scrollable horizontally on small screens */
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    /* Make buttons full width for easier tapping */
+    .btn {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+    }
+    
+    /* Make input fields bigger for easier typing */
+    input[type="text"], 
+    input[type="password"] {
+        padding: 12px;
+        font-size: 1em;
+    }
+}

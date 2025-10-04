@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassKeeper - Personal Password Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">PassKeeper</div>
+        <ul>
+            <li>Dashboard</li>
+            <li>Features</li>
+            <li>Support</li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h1>Secure Password Vault</h1>
+        <p>Welcome! Safeguard every password in your digital life with PassX. Stay secure and organized without ever needing to remember all your credentials again.</p>
+        <h2>Your Saved Logins <span id="alert">(Password copied!)</span></h2> 
+        <table>
+            <tr>
+                <th>Site</th>
+                <th>User ID</th>
+                <th>Password</th>
+                <th>Remove</th>
+            </tr> 
+        </table>
+
+        <h2>Add New Login</h2>
+        <form action="/submit" method="post">
+
+            <label for="website">Site:</label>
+            <input type="text" id="website" name="website" required>
+            <br><br>
+
+            <label for="username">User ID:</label>
+            <input type="text" id="username" name="username" required>
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <br>
+
+            <button class="btn" type="submit">Save Login</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
